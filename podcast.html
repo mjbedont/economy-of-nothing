@@ -45,7 +45,7 @@
       <br><em>(Non-compliance may result in immediate reassignment to asteroid mining duty.)</em>
     </p>
 
-    <!-- Latest episode, filled in by the script below from the first entry in EPISODES -->
+    <!-- Latest episode, filled in by the script below from the first entry in SERIES -->
     <section id="latest"></section>
 
     <h2>Episode Guide</h2>
@@ -82,98 +82,98 @@
   </footer>
 
   <script>
-    /* To add a new episode: put one line at the TOP of the 300 series list.
-       Format: [number, libsyn id, blurb]. It becomes the featured episode automatically.
+    /* To add a new episode: put one line at the TOP of the Season 3 list.
+       Format: [number, libsyn id, title, blurb]. It becomes the featured episode automatically.
        When a series passes its last episode, start a new SERIES entry. */
     var SERIES = [
       { name: "Season 3", open: true, eps: [
-        [312, "43872869", "The economy is great at parties and mean when nobody is looking. GTA VI gets expensed as media criticism. None of you are going to be president, and capitalism still needs a Batman for its Joker. The Moonshine picks up a mystery box from the only D1CK robot working today."],
-        [311, "43781414", "Two Wongs do not make a right, but the chips still ship through Singapore. Every billionaire runs a walled city, and you pick which one you are a serf in. GTA VI is the next fugazi. The Moonshine gets a bat, a grappling arm, and a laser that never stops."],
-        [310, "43708194", "Every alien is already on your TV. Two years or $20,000 is not a choice. The Empire has no railings around the reactor. Do not press the red button."],
-        [309, "43607389", "The Dark Orbit picks your scripture. Lot is bad at everything. Skulk asks for your number. You just got got, homie."],
-        [308, "43464044", "Bathroom tokens are ruled a store of value. Xbox starts billing by the minute. Hamilton did not write the amendments. Hope in one hand, you know the rest."],
-        [307, "43371414", "The Skull Pirates rig the mission board for Planet Fun. The entry fee has an entry fee. Bathroom tokens are capped at three. Strike two brings the security bots."],
-        [306, "43267638", "A business retreat goes on the LLC's tab. Draconaria explodes, but not canon. Mississippi is pitched as the liaison for good missions. Somebody forgot to use the hand spinner until it was audible."],
-        [305, "43186488", "Last week's episode tanked and Alan Michaels falls flat with test audiences. He gets a prison backstory and a Tired Ben Affleck Batman voice. The Captain shoots first and declares none of it canon. Mr. Green wakes up in a Nothing Corporation hospital bed with a 37 monies bill."],
-        [304, "43060123", "Alan Michaels gets an eyepatch and a cut over the eye. The mailbag arrives on glitter scrolls and is full of crimes. Mitch McConnell and the dead internet share one long spiral. Mr. Green's baby dragon shows up with old man scruff and a taste for raw chicken."],
-        [303, "42985953", "The crew benchmarks a good day and lands on four. Ignorance gets put on trial, and it loses. Draconaria's egg heist picks up a third option. Mr. Green's new mouth causes an eyebrow crisis."],
-        [302, "42902315", "A live-puppet rig turns Mike into the Captain in real time. FastPass economics gets a full teardown. Skynet comparisons meet a Bitcoin/gold/equities forecast. Mr. Green stages a coup and demands a raise in imaginary math."],
-        [301, "42817060", "A Bop It survives review as a weapon system. A pizza box gets a trial before it's trashed. The Dark Orbit turns out to be Iran-Contra. Nobody agrees on what \"orally\" means."]
+        [312, "43872869", "The \"Boyfriend in a Lifetime Movie\" Economy", "The economy is great at parties and mean when nobody is looking. GTA VI gets expensed as media criticism. None of you are going to be president, and capitalism still needs a Batman for its Joker. The Moonshine picks up a mystery box from the only D1CK robot working today."],
+        [311, "43781414", "Two Wongs Do Not Make a Right", "Two Wongs do not make a right, but the chips still ship through Singapore. Every billionaire runs a walled city, and you pick which one you are a serf in. GTA VI is the next fugazi. The Moonshine gets a bat, a grappling arm, and a laser that never stops."],
+        [310, "43708194", "Do Not Press the Red Button", "Every alien is already on your TV. Two years or $20,000 is not a choice. The Empire has no railings around the reactor. Do not press the red button."],
+        [309, "43607389", "You Just Got Got, Homie", "The Dark Orbit picks your scripture. Lot is bad at everything. Skulk asks for your number. You just got got, homie."],
+        [308, "43464044", "Bathroom Tokens Are a Store of Value", "Bathroom tokens are ruled a store of value. Xbox starts billing by the minute. Hamilton did not write the amendments. Hope in one hand, you know the rest."],
+        [307, "43371414", "The Entry Fee Has an Entry Fee", "The Skull Pirates rig the mission board for Planet Fun. The entry fee has an entry fee. Bathroom tokens are capped at three. Strike two brings the security bots."],
+        [306, "43267638", "The Business Retreat on the LLC's Tab", "A business retreat goes on the LLC's tab. Draconaria explodes, but not canon. Mississippi is pitched as the liaison for good missions. Somebody forgot to use the hand spinner until it was audible."],
+        [305, "43186488", "Tired Ben Affleck Batman", "Last week's episode tanked and Alan Michaels falls flat with test audiences. He gets a prison backstory and a Tired Ben Affleck Batman voice. The Captain shoots first and declares none of it canon. Mr. Green wakes up in a Nothing Corporation hospital bed with a 37 monies bill."],
+        [304, "43060123", "The Mailbag Is Full of Crimes", "Alan Michaels gets an eyepatch and a cut over the eye. The mailbag arrives on glitter scrolls and is full of crimes. Mitch McConnell and the dead internet share one long spiral. Mr. Green's baby dragon shows up with old man scruff and a taste for raw chicken."],
+        [303, "42985953", "Ignorance Goes on Trial", "The crew benchmarks a good day and lands on four. Ignorance gets put on trial, and it loses. Draconaria's egg heist picks up a third option. Mr. Green's new mouth causes an eyebrow crisis."],
+        [302, "42902315", "The Live-Puppet Captain", "A live-puppet rig turns Mike into the Captain in real time. FastPass economics gets a full teardown. Skynet comparisons meet a Bitcoin/gold/equities forecast. Mr. Green stages a coup and demands a raise in imaginary math."],
+        [301, "42817060", "The Bop It Weapon System", "A Bop It survives review as a weapon system. A pizza box gets a trial before it's trashed. The Dark Orbit turns out to be Iran-Contra. Nobody agrees on what \"orally\" means."]
       ]},
       { name: "Season 2", eps: [
-        [231, "42545350", "An asteroid field solves the getaway problem. A robo skull renames himself mid-fight. The MacGuffin turns out to be a Bop It. Somebody has feelings about a fifteen dollar tip."],
-        [230, "42469690", "The box is finally going back where it came from. Fifty pizzas nobody ordered. CLones blame the guy next to him. The Captain runs out of juice."],
-        [229, "42385330", "The mustache was the key the whole time. Nobody backs a truck into space correctly. Green is too high to leave autopilot. The total addressable market includes Jupiter."],
-        [228, "42305255", "It's All Fugazi. The mustache was the key the whole time. Nobody knows math anymore. Mr. Green never recovers."],
-        [227, "42236795", "Mr. Green's Monetary Maneuver. The airlock isn't opening. Bonehead won't stop talking about cats. The knife of truth is now canon."],
-        [226, "42159060", "A Dystopian Odyssey Through the Corporate Cosmos. A new Jeeves clocks in. The mustache gives it away. The Captain gets called upstairs."],
-        [225, "42064480", "They Got The Shite-est Touch. The Skulls steal the box. The Captain and Mr. Green spiral. The Law can't be trusted."],
-        [224, "41986400", "The DoorDash Pivot. The box got mailed to Postman Bobert. Postman Bobert may be the marshal."],
-        [223, "41735700", "The Subtle Art of Being a Peak Male. The box is still in the truck. Peak Male is still not a good name."],
-        [222, "41658305", "JJ Abrams' Mystery Box Delivery, SpaceX IPO Fugazi & Cowboy Robot Law. The package has been delivered. The Skulk Pirates have thoughts."],
-        [221, "41578100", "Economy of Cowards. The grift is the point. The skull pirates are still chasing the truck."],
-        [220, "41518935", "The American Nightmare. They think you're real dumb. Go to alien.gov and see for yourself."],
-        [219, "41424995", "The Romans Had No Word for Zero. Someone should really report this. The robot does not care."],
-        [218, "41344400", "The Minimum Viable Future. The job was never real. You were training their AI."],
-        [217, "41256875", "Ads on Your Eyelids. The extraction economy doesn't clock out. Neither do we."],
-        [216, "41152625", "The robot has a lunch break. And a second lunch break. The box is right there."],
-        [215, "41043180", "My Coworker Is a Telepath. He developed the ability out of boredom somewhere around the third floor. The elevator hasn't moved. We're still going up."],
-        [214, "40947050", "Parking Lot Depression. The Skull Pirates are watching the dispatch, the Captain wants to finish his beer before clocking in, and somehow we end up knee-deep in medieval sewage. We're not going in yet."],
-        [213, "40864310", "Brace Yourself. The 2026 Zelda Triforce Grift, nostalgia as a product they sell you, and why modern actors just stare at things. Welcome to Griff City. Fundamentals don't matter here."],
-        [212, "40649405", "Last Vacation Ever. Envy runs the stock market, unions fell for a reason, and Hollywood is culturally fracking your nostalgia. Enjoy the beach while you can afford one."],
-        [211, "40599815", "Your Price May Vary. Bitcoin is just a Pokemon card, Walmart patented your grocery bill, and the kids in Zimbabwe already warned us. The grift has a face and it's charging you more while you're standing in the aisle."],
-        [210, "40507070", "Die Hard in an Economy. Hollywood runs a soup kitchen line for celebrities, AI gets worse on purpose, and the Captain hides in the vents while everyone cuts corners until everything they create are round boring spheres of nothing."],
-        [209, "40374050", "Monetary Relativism. Alexa refuses to play DMX, AI assistants get suspicious, and the conversation spirals into algorithmic control, Big Tech monopolies, stablecoins, and the strange economics of whoever has the most money deciding reality."],
-        [208, "40293160", "Social Media Is Dead, Long Live Social Media. Pirate camera cannons, high-school internet, lo-fi phone fantasies, tokenized money, automation anxiety, and a Scrubs revival. Platforms collapse. The structure remains."],
-        [207, "40203490", "Everything Is Here Except the Point. Sacred geometry, phone addiction, digital town squares, currency debasement, and the feeling that modern life is satire without a punchline."],
-        [206, "40131065", "Subscription to Subjugation. Streaming became rent. Auto-pay became obedience. A revolt against recurring revenue, AI creep, corporate consolidation, and the quiet expectation that you'll just keep paying."],
-        [205, "40053250", "Attention as currency, platforms as conditioning, and the subtle training of the mind. Short-form loops, subconscious reinforcement, and why participation feels mandatory even when it produces nothing."],
-        [204, "39972695", "Sequel culture, corporate loops, layoffs, ads, and the illusion of progress. How systems recycle content, recycle labor, and call it growth."],
-        [203, "39892420", "Why Nothing Feels Real. Wokeness as a scare word, artificial scarcity, hollow awards, celebrity sellouts, phones as extraction devices, and a generation that slipped through the data net."],
-        [202, "39792600", "You're Still Expected to Participate. Gambling apps, passive income schemes, work culture, platforms, and the normalization of showing up without payoff."],
-        [201, "39684110", "Movie Magic, People. Stranger Things Season 5, mystery boxes, bird flu vampires, speculative labor, Pokémon market manipulation, and the slow collapse of modern TV."]
+        [231, "42545350", "The MacGuffin Is a Bop It", "An asteroid field solves the getaway problem. A robo skull renames himself mid-fight. The MacGuffin turns out to be a Bop It. Somebody has feelings about a fifteen dollar tip."],
+        [230, "42469690", "Fifty Pizzas Nobody Ordered", "The box is finally going back where it came from. Fifty pizzas nobody ordered. CLones blame the guy next to him. The Captain runs out of juice."],
+        [229, "42385330", "Nobody Backs a Truck Into Space Correctly", "The mustache was the key the whole time. Nobody backs a truck into space correctly. Green is too high to leave autopilot. The total addressable market includes Jupiter."],
+        [228, "42305255", "It's All Fugazi", "The mustache was the key the whole time. Nobody knows math anymore. Mr. Green never recovers."],
+        [227, "42236795", "Mr. Green's Monetary Maneuver", "The airlock isn't opening. Bonehead won't stop talking about cats. The knife of truth is now canon."],
+        [226, "42159060", "A Dystopian Odyssey Through the Corporate Cosmos", "A new Jeeves clocks in. The mustache gives it away. The Captain gets called upstairs."],
+        [225, "42064480", "They Got The Shite-est Touch", "The Skulls steal the box. The Captain and Mr. Green spiral. The Law can't be trusted."],
+        [224, "41986400", "The DoorDash Pivot", "The box got mailed to Postman Bobert. Postman Bobert may be the marshal."],
+        [223, "41735700", "The Subtle Art of Being a Peak Male", "The box is still in the truck. Peak Male is still not a good name."],
+        [222, "41658305", "JJ Abrams' Mystery Box Delivery, SpaceX IPO Fugazi &amp; Cowboy Robot Law", "The package has been delivered. The Skulk Pirates have thoughts."],
+        [221, "41578100", "Economy of Cowards", "The grift is the point. The skull pirates are still chasing the truck."],
+        [220, "41518935", "The American Nightmare", "They think you're real dumb. Go to alien.gov and see for yourself."],
+        [219, "41424995", "The Romans Had No Word for Zero", "Someone should really report this. The robot does not care."],
+        [218, "41344400", "The Minimum Viable Future", "The job was never real. You were training their AI."],
+        [217, "41256875", "Ads on Your Eyelids", "The extraction economy doesn't clock out. Neither do we."],
+        [216, "41152625", "The Robot Has a Lunch Break", "The robot has a lunch break. And a second lunch break. The box is right there."],
+        [215, "41043180", "My Coworker Is a Telepath", "He developed the ability out of boredom somewhere around the third floor. The elevator hasn't moved. We're still going up."],
+        [214, "40947050", "Parking Lot Depression", "The Skull Pirates are watching the dispatch, the Captain wants to finish his beer before clocking in, and somehow we end up knee-deep in medieval sewage. We're not going in yet."],
+        [213, "40864310", "Brace Yourself", "The 2026 Zelda Triforce Grift, nostalgia as a product they sell you, and why modern actors just stare at things. Welcome to Griff City. Fundamentals don't matter here."],
+        [212, "40649405", "Last Vacation Ever", "Envy runs the stock market, unions fell for a reason, and Hollywood is culturally fracking your nostalgia. Enjoy the beach while you can afford one."],
+        [211, "40599815", "Your Price May Vary", "Bitcoin is just a Pokemon card, Walmart patented your grocery bill, and the kids in Zimbabwe already warned us. The grift has a face and it's charging you more while you're standing in the aisle."],
+        [210, "40507070", "Die Hard in an Economy", "Hollywood runs a soup kitchen line for celebrities, AI gets worse on purpose, and the Captain hides in the vents while everyone cuts corners until everything they create are round boring spheres of nothing."],
+        [209, "40374050", "Monetary Relativism", "Alexa refuses to play DMX, AI assistants get suspicious, and the conversation spirals into algorithmic control, Big Tech monopolies, stablecoins, and the strange economics of whoever has the most money deciding reality."],
+        [208, "40293160", "Social Media Is Dead, Long Live Social Media", "Pirate camera cannons, high-school internet, lo-fi phone fantasies, tokenized money, automation anxiety, and a Scrubs revival. Platforms collapse. The structure remains."],
+        [207, "40203490", "Everything Is Here Except the Point", "Sacred geometry, phone addiction, digital town squares, currency debasement, and the feeling that modern life is satire without a punchline."],
+        [206, "40131065", "Subscription to Subjugation", "Streaming became rent. Auto-pay became obedience. A revolt against recurring revenue, AI creep, corporate consolidation, and the quiet expectation that you'll just keep paying."],
+        [205, "40053250", "Attention as Currency", "Attention as currency, platforms as conditioning, and the subtle training of the mind. Short-form loops, subconscious reinforcement, and why participation feels mandatory even when it produces nothing."],
+        [204, "39972695", "The Illusion of Progress", "Sequel culture, corporate loops, layoffs, ads, and the illusion of progress. How systems recycle content, recycle labor, and call it growth."],
+        [203, "39892420", "Why Nothing Feels Real", "Wokeness as a scare word, artificial scarcity, hollow awards, celebrity sellouts, phones as extraction devices, and a generation that slipped through the data net."],
+        [202, "39792600", "You're Still Expected to Participate", "Gambling apps, passive income schemes, work culture, platforms, and the normalization of showing up without payoff."],
+        [201, "39684110", "Movie Magic, People", "Stranger Things Season 5, mystery boxes, bird flu vampires, speculative labor, Pokémon market manipulation, and the slow collapse of modern TV."]
       ]},
       { name: "Season 1", eps: [
-        [123, "39487315", "All Systems Nominal. A \"quick\" warm-up spirals into platform anxiety, YouTube and AI rollouts, VR consciousness, and celebrity noise. Everything works. Nothing resolves."],
-        [122, "39417160", "Stranger Things Have Happened. Safe horror, vampire movies without stakes, Netflix IP fatigue, and why nothing is allowed to end anymore."],
-        [121, "39332660", "Stuff We Shouldn't Say Out Loud. JJ Abrams' Mystery Box, a full Tarantino meltdown, Bitcoin skepticism, AI chip-war paranoia, and Mr. Green's portfolio confessions."],
-        [120, "39155805", "My First Day of Pilot School. Mike & Mike break down the Scrubs pilot while accidentally inventing Nothing Corp's official orientation program. Mississippi the Dog stages a hostile takeover."],
-        [119, "39053200", "The Blandtastic Bore. Marvel's Fantastic Four (2025) takes its \"First Steps,\" and somehow every single one is a misstep."],
-        [118, "38985090", "Trillion Is the New Billion. Elon Musk's trillion-dollar payday, government shutdowns as content, and the rise of the Dark Orbit."],
-        [117, "38898695", "Circle Jerk Economics. Quantum computing hype, AI feedback loops, divine grifts, and the illusion of value."],
-        [116, "38801080", "Optimized Capitalism. Planned obsolescence, streaming monopolies, AI content factories, and the five-year washer."],
-        [115, "38720505", "The Jared Leto Problem. Pokémon logic, Tron: Ares, cult fandoms, and why Hollywood keeps rewarding failure."],
-        [114, "38564335", "Only Forget Freddy Krueger. Bill Burr performs in Saudi Arabia, Freddy vs Jason makes less sense than ever, and HBO Max keeps charging for nothing."],
-        [113, "38481155", "The Man of Still. Superman in the Age of Content. James Gunn's reboot versus Zack Snyder's Man of Steel."],
-        [112, "38403730", "Did the rapture already happen without us? Why is Christmas here in October? Andrew Jackson's White House fight club, Netflix bumps, and nepo babies."],
-        [111, "38317975", "Cash never has an outage, Bitcoin might be a glittery coupon book, and nobody wants a TV strapped to their eyeballs. A hard turn into Fight Club (1999)."],
-        [110, "38234525", "Alien Earths, Mario Galaxy worlds, simulation theory spirals, and the chaos of cosmic capitalism. Dogs chasing mailmen, squirrels, and whatever else comes next."],
-        [109, "38145245", "$98 gambling wins vs. lifeguard wages, AI hype that feels like Clippy 2.0, football officiating disasters, Brendan Fraser vs. The Rock, and Taylor Swift's NFL crossover."],
-        [108, "38051625", "Missionary misunderstandings, Mass Effect TV speculation, a 28 Years Later zombie rant, and business fundamentals gone wrong."],
-        [107, "37954525", "Tom Cruise still won't go to space, Rick & Morty isn't the same without Roiland, and the Streaming Wars keep burning bad money after bad money."],
-        [106, "37876480", "Mr. Green's \"Totally Real Stock Tips™\" (not financial advice), streaming \"subtracts,\" HOAs vs. fruit trees, AI nostalgia, and car trouble chaos."],
-        [105, "37760390", "From $10 ice cream conspiracies to streaming ads and pop culture crimes."],
-        [104, "37664505", "The pirates are bloated, the billionaires are rebooted, and Four Loko is banned but not forgotten."],
-        [103, "37589255", "Sarah shows up on time. Nothing else goes well, there are some funny bits."],
-        [102, "37496640", "The Star Wars Special. Andor, Clone Wars, nostalgia, rebellion, and algorithms. Mike B has a theory about content and the Empire."],
-        [101, "37407295", "The podcast reboot begins with a recliner, some lightning, and a dream. Mr. Green lays down lore from his orbital man cave. Welcome to The Sheep of Wall Street."]
+        [123, "39487315", "All Systems Nominal", "A \"quick\" warm-up spirals into platform anxiety, YouTube and AI rollouts, VR consciousness, and celebrity noise. Everything works. Nothing resolves."],
+        [122, "39417160", "Stranger Things Have Happened", "Safe horror, vampire movies without stakes, Netflix IP fatigue, and why nothing is allowed to end anymore."],
+        [121, "39332660", "Stuff We Shouldn't Say Out Loud", "JJ Abrams' Mystery Box, a full Tarantino meltdown, Bitcoin skepticism, AI chip-war paranoia, and Mr. Green's portfolio confessions."],
+        [120, "39155805", "My First Day of Pilot School", "Mike & Mike break down the Scrubs pilot while accidentally inventing Nothing Corp's official orientation program. Mississippi the Dog stages a hostile takeover."],
+        [119, "39053200", "The Blandtastic Bore", "Marvel's Fantastic Four (2025) takes its \"First Steps,\" and somehow every single one is a misstep."],
+        [118, "38985090", "Trillion Is the New Billion", "Elon Musk's trillion-dollar payday, government shutdowns as content, and the rise of the Dark Orbit."],
+        [117, "38898695", "Circle Jerk Economics", "Quantum computing hype, AI feedback loops, divine grifts, and the illusion of value."],
+        [116, "38801080", "Optimized Capitalism", "Planned obsolescence, streaming monopolies, AI content factories, and the five-year washer."],
+        [115, "38720505", "The Jared Leto Problem", "Pokémon logic, Tron: Ares, cult fandoms, and why Hollywood keeps rewarding failure."],
+        [114, "38564335", "Only Forget Freddy Krueger", "Bill Burr performs in Saudi Arabia, Freddy vs Jason makes less sense than ever, and HBO Max keeps charging for nothing."],
+        [113, "38481155", "The Man of Still", "Superman in the Age of Content. James Gunn's reboot versus Zack Snyder's Man of Steel."],
+        [112, "38403730", "Did the Rapture Already Happen Without Us?", "Did the rapture already happen without us? Why is Christmas here in October? Andrew Jackson's White House fight club, Netflix bumps, and nepo babies."],
+        [111, "38317975", "Cash Never Has an Outage", "Cash never has an outage, Bitcoin might be a glittery coupon book, and nobody wants a TV strapped to their eyeballs. A hard turn into Fight Club (1999)."],
+        [110, "38234525", "Alien Earths and Cosmic Capitalism", "Alien Earths, Mario Galaxy worlds, simulation theory spirals, and the chaos of cosmic capitalism. Dogs chasing mailmen, squirrels, and whatever else comes next."],
+        [109, "38145245", "$98 Gambling Wins vs. Lifeguard Wages", "$98 gambling wins vs. lifeguard wages, AI hype that feels like Clippy 2.0, football officiating disasters, Brendan Fraser vs. The Rock, and Taylor Swift's NFL crossover."],
+        [108, "38051625", "Missionary Misunderstandings", "Missionary misunderstandings, Mass Effect TV speculation, a 28 Years Later zombie rant, and business fundamentals gone wrong."],
+        [107, "37954525", "Tom Cruise Still Won't Go to Space", "Tom Cruise still won't go to space, Rick & Morty isn't the same without Roiland, and the Streaming Wars keep burning bad money after bad money."],
+        [106, "37876480", "Mr. Green's Totally Real Stock Tips™", "Mr. Green's \"Totally Real Stock Tips™\" (not financial advice), streaming \"subtracts,\" HOAs vs. fruit trees, AI nostalgia, and car trouble chaos."],
+        [105, "37760390", "$10 Ice Cream Conspiracies", "From $10 ice cream conspiracies to streaming ads and pop culture crimes."],
+        [104, "37664505", "The Pirates Are Bloated", "The pirates are bloated, the billionaires are rebooted, and Four Loko is banned but not forgotten."],
+        [103, "37589255", "Sarah Shows Up on Time", "Sarah shows up on time. Nothing else goes well, there are some funny bits."],
+        [102, "37496640", "The Star Wars Special", "Andor, Clone Wars, nostalgia, rebellion, and algorithms. Mike B has a theory about content and the Empire."],
+        [101, "37407295", "The Sheep of Wall Street", "The podcast reboot begins with a recliner, some lightning, and a dream. Mr. Green lays down lore from his orbital man cave. Welcome to The Sheep of Wall Street."]
       ]},
       { name: "Season 0", eps: [
-        [15, "37308875", "Burnout culture meets corporate satire as Mike returns, Dispatch spirals, and Cheyenne pitches a collectible card game to solve the economy."],
-        [14, "37231450", "We try to structure the fake TV show we've been improvising for 14 episodes. It doesn't go well."],
-        [13, "37106190", "A tank full of sharks. A truck with no brakes. Lance is immortal. Mr. Green gets a theme song."],
-        [12, "37020800", "Waffles. Castrati. The Captain's breaking down. Mr. Green's got thoughts on brunch."],
-        [11, "36911380", "Mike, Ryan, and Alex enter a metaphor too surreal to escape. Nothing is real, but the hurt is corporate-approved™."],
-        [10, "36826930", "Dispatch bureaucracy. Moral Kombat. Mississippi leads a labor strike. Sailor Moon saves the economy."],
-        [9, "36717195", "The crew gets stuck in Dispatch. Elevators jam. The jingle plays again. And again. Mr. Green fights She-Rogan in the octagon."],
-        [8, "36617825", "Cheyenne becomes Bob Kelso. Mr. Green brands the ship and burns the kitchen down. Mike Allen gets cold medicine. And a trophy."],
-        [7, "36535650", "What if capitalism was a board game? The crew invents Monopoly Squid Game™."],
-        [6, "36431120", "Magic, monarchy, and multi-threaded mayhem. The Moonshine crew investigates a missing egg on the world of Dracronaria."],
-        [5, "36340450", "Deep space scurvy. Secret orphanages. Cogs in a galactic machine."],
-        [4, "36244260", "Who's really the hero? The captain, the strategist, or the system itself?"],
-        [3, "36099175", "Glitter, interns, corporate ambition, and one golden Russian nesting doll of a ship."],
-        [2, "36044645", "Mike, Ryan, and Mike Allen try to untangle Episode 1 of the show. There are pirates. There are cowboys. There are robots."],
-        [1, "35945225", "Michael and Ryan go way too deep into the show's theme song. Spoilers, satire, and existential dread included."]
+        [15, "37308875", "", "Burnout culture meets corporate satire as Mike returns, Dispatch spirals, and Cheyenne pitches a collectible card game to solve the economy."],
+        [14, "37231450", "", "We try to structure the fake TV show we've been improvising for 14 episodes. It doesn't go well."],
+        [13, "37106190", "", "A tank full of sharks. A truck with no brakes. Lance is immortal. Mr. Green gets a theme song."],
+        [12, "37020800", "", "Waffles. Castrati. The Captain's breaking down. Mr. Green's got thoughts on brunch."],
+        [11, "36911380", "", "Mike, Ryan, and Alex enter a metaphor too surreal to escape. Nothing is real, but the hurt is corporate-approved™."],
+        [10, "36826930", "", "Dispatch bureaucracy. Moral Kombat. Mississippi leads a labor strike. Sailor Moon saves the economy."],
+        [9, "36717195", "", "The crew gets stuck in Dispatch. Elevators jam. The jingle plays again. And again. Mr. Green fights She-Rogan in the octagon."],
+        [8, "36617825", "", "Cheyenne becomes Bob Kelso. Mr. Green brands the ship and burns the kitchen down. Mike Allen gets cold medicine. And a trophy."],
+        [7, "36535650", "", "What if capitalism was a board game? The crew invents Monopoly Squid Game™."],
+        [6, "36431120", "", "Magic, monarchy, and multi-threaded mayhem. The Moonshine crew investigates a missing egg on the world of Dracronaria."],
+        [5, "36340450", "", "Deep space scurvy. Secret orphanages. Cogs in a galactic machine."],
+        [4, "36244260", "", "Who's really the hero? The captain, the strategist, or the system itself?"],
+        [3, "36099175", "", "Glitter, interns, corporate ambition, and one golden Russian nesting doll of a ship."],
+        [2, "36044645", "", "Mike, Ryan, and Mike Allen try to untangle Episode 1 of the show. There are pirates. There are cowboys. There are robots."],
+        [1, "35945225", "", "Michael and Ryan go way too deep into the show's theme song. Spoilers, satire, and existential dread included."]
       ]}
     ];
 
@@ -187,12 +187,14 @@
       return '<div class="external-links"><a href="/podcast/eon' + pad(n) + '.html" class="button patreon-button">Access Classified Data</a></div>';
     }
 
+    function label(e) { return e[2] ? pad(e[0]) + " | " + e[2] : "Episode " + pad(e[0]); }
+
     // Latest episode
-    var top = SERIES[0].eps[0];
+    var newest = SERIES[0].eps[0];
     document.getElementById("latest").innerHTML =
-      '<h2>Latest Transmission | Episode ' + pad(top[0]) + '</h2>' +
-      '<div class="libsyn-embed"><div class="episode-details"><p><em>' + top[2] + '</em></p>' +
-      embed(top[1], "The Economy of Nothing Podcast Episode " + top[0]) + links(top[0]) + '</div></div>';
+      '<h2>Latest Transmission</h2>' +
+      '<div class="libsyn-embed"><div class="episode-details"><p><strong>' + label(newest) + '</strong></p><p><em>' + newest[3] + '</em></p>' +
+      embed(newest[1], "The Economy of Nothing Podcast Episode " + newest[0]) + links(newest[0]) + '</div></div>';
 
     // Archive
     var archive = document.getElementById("archive"), jump = document.getElementById("jump");
@@ -201,8 +203,8 @@
       d.className = "series"; d.id = "series-" + i; if (s.open) d.open = true;
       var html = '<summary>' + s.name + '</summary><div class="series-body">';
       s.eps.forEach(function (e) {
-        html += '<details class="ep" data-id="' + e[1] + '" data-n="' + e[0] + '"><summary>Episode ' + pad(e[0]) + '</summary>' +
-                '<p><em>' + e[2] + '</em></p><div class="slot"></div>' + links(e[0]) + '</details>';
+        html += '<details class="ep" data-id="' + e[1] + '" data-n="' + e[0] + '"><summary>' + label(e) + '</summary>' +
+                '<p><em>' + e[3] + '</em></p><div class="slot"></div>' + links(e[0]) + '</details>';
       });
       d.innerHTML = html + '</div>';
       archive.appendChild(d);
